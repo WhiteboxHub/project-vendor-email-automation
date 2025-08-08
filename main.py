@@ -16,7 +16,7 @@ with open(os.getenv("EMAIL_ACCOUNTS_FILE"), 'r') as f:
     email_accounts = json.load(f)
     
     
-sender_name = "Ramani Moganti"
+sender_name = "name"
 
 
 current_account_index = 0
