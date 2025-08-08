@@ -1,0 +1,5 @@
+.env
+email_accounts.json
+resumes/*
+logs/*
+vendoremails.csv
