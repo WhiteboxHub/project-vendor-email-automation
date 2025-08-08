@@ -31,7 +31,7 @@ LOG_FILE = "logs/sent_emails.csv"
 os.makedirs(os.path.dirname(LOG_FILE), exist_ok=True)
 
 # Path to resume PDF
-RESUME_PATH = os.path.join("resumes", "Ramani_resume.pdf")  # <-- Place your PDF file in the same directory as this script
+RESUME_PATH = os.path.join("resumes", "resume.pdf")  # <-- Place your PDF file in the same directory as this script
 
 # Subject and Body (updated body with LinkedIn link)
 subject = "GenAI Engineer | USC | Seeking Opportunities"
